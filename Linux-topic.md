@@ -1,6 +1,5 @@
-1、ssh免密码登陆?
-***
 
+1、ssh免密码登陆?
 ssh-keygen -t rsa //生成秘钥文件
 id_rsa为私钥文件，id_rsa.pub为公钥文件
 ssh-copy-id -i ~/.ssh/id_rsa.pub dss@10.164.194.42 //cp到远程server
